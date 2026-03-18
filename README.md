@@ -16,10 +16,5 @@ A frontend clone of Amazon homepage built using HTML & CSS.
 - HTML5
 - CSS3
 
-## Future Improvements
-- Add JavaScript functionality
-- Make fully responsive
-- Add backend (login/cart)
-
 ## Author
 Devendra Naik
